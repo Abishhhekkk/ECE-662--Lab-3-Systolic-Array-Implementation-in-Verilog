@@ -28,7 +28,7 @@ module systolic_array_tb;
     integer cycle = 0;
 
     // Device Under Test
-    systolic_array_top #(
+    systolic_array_ff #(
         .DATA_WIDTH(DATA_WIDTH)
     ) DUT (
         .clk(clk),

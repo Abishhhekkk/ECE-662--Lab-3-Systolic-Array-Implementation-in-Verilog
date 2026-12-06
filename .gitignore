@@ -16,3 +16,12 @@ venv/
 # Tool-generated files
 *.jou
 *.log.tmp
+
+# Generated simulation outputs
+simulation/
+*.out
+*.vvp
+
+# Temporary tool files
+*.jou
+*.log.tmp

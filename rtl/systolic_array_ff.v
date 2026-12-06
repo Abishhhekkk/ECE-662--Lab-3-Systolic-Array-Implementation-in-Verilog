@@ -1,7 +1,7 @@
 
 `timescale 1ns/1ps
 
-module systolic_array_top #(
+module systolic_array_ff #(
     parameter DATA_WIDTH = 8
 )(
     input logic clk,
@@ -28,7 +28,7 @@ module systolic_array_top #(
     logic signed [DATA_WIDTH-1:0] y_s2;
 
     // Slice 3: First for X, last for Y
-    systolic_slice #(.DATA_WIDTH(DATA_WIDTH)) slice3 (
+    systolic_slice_ff #(.DATA_WIDTH(DATA_WIDTH)) slice3 (
         .clk(clk),
         .rst_n(rst_n),
         .x_in(x_in),
@@ -39,7 +39,7 @@ module systolic_array_top #(
     );
 
     // Slice 2
-    systolic_slice #(.DATA_WIDTH(DATA_WIDTH)) slice2 (
+    systolic_slice_ff #(.DATA_WIDTH(DATA_WIDTH)) slice2 (
         .clk(clk),
         .rst_n(rst_n),
         .x_in(x_s3),
@@ -50,7 +50,7 @@ module systolic_array_top #(
     );
 
     // Slice 1: Last for X, first for Y
-    systolic_slice #(.DATA_WIDTH(DATA_WIDTH)) slice1 (
+    systolic_slice_ff #(.DATA_WIDTH(DATA_WIDTH)) slice1 (
         .clk(clk),
         .rst_n(rst_n),
         .x_in(x_s2),

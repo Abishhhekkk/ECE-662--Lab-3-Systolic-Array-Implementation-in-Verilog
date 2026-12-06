@@ -17,7 +17,7 @@ module systolic_slice_stream_tb;
 
     integer passed = 0;
 
-    systolic_slice #(
+    systolic_slice_ff #(
         .DATA_WIDTH(DATA_WIDTH)
     ) DUT (
         .clk(clk),
