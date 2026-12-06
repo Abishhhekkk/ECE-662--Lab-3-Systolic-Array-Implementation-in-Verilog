@@ -1,0 +1,438 @@
+VCD info: dumpfile simulation/latch_array.vcd opened for output.
+[PASS] Reset Slice 1 X | Actual=0 Expected=0
+[PASS] Reset Slice 2 X | Actual=0 Expected=0
+[PASS] Reset Slice 3 X | Actual=0 Expected=0
+[PASS] Reset Slice 1 Y | Actual=0 Expected=0
+[PASS] Reset Slice 2 Y | Actual=0 Expected=0
+[PASS] Reset Result | Actual=0 Expected=0
+
+================================
+MODE 1: ZERO PREVIOUS ACCUMULATION
+================================
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=6 Expected=6
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=20 Expected=20
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=24 Expected=24
+[PASS] Slice 3 X | Actual=7 Expected=7
+[PASS] Slice 2 X | Actual=6 Expected=6
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=15 Expected=15
+[PASS] Final Result | Actual=24 Expected=24
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=18 Expected=18
+[PASS] Slice 3 product | Actual=28 Expected=28
+[PASS] Slice 3 X | Actual=8 Expected=8
+[PASS] Slice 2 X | Actual=7 Expected=7
+[PASS] Slice 1 X | Actual=6 Expected=6
+[PASS] Slice 1 Y | Actual=10 Expected=10
+[PASS] Slice 2 Y | Actual=18 Expected=18
+[PASS] Final Result | Actual=43 Expected=43
+[PASS] Slice 1 product | Actual=12 Expected=12
+[PASS] Slice 2 product | Actual=21 Expected=21
+[PASS] Slice 3 product | Actual=32 Expected=32
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=8 Expected=8
+[PASS] Slice 1 X | Actual=7 Expected=7
+[PASS] Slice 1 Y | Actual=12 Expected=12
+[PASS] Slice 2 Y | Actual=31 Expected=31
+[PASS] Final Result | Actual=50 Expected=50
+[PASS] Slice 1 product | Actual=14 Expected=14
+[PASS] Slice 2 product | Actual=24 Expected=24
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=8 Expected=8
+[PASS] Slice 1 Y | Actual=14 Expected=14
+[PASS] Slice 2 Y | Actual=36 Expected=36
+[PASS] Final Result | Actual=31 Expected=31
+[PASS] Slice 1 product | Actual=16 Expected=16
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=16 Expected=16
+[PASS] Slice 2 Y | Actual=14 Expected=14
+[PASS] Final Result | Actual=36 Expected=36
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=16 Expected=16
+[PASS] Final Result | Actual=14 Expected=14
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=16 Expected=16
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=20 Expected=20
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=15 Expected=15
+[PASS] Final Result | Actual=20 Expected=20
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=10 Expected=10
+[PASS] Slice 2 Y | Actual=15 Expected=15
+[PASS] Final Result | Actual=35 Expected=35
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=10 Expected=10
+[PASS] Slice 2 Y | Actual=25 Expected=25
+[PASS] Final Result | Actual=35 Expected=35
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=10 Expected=10
+[PASS] Slice 2 Y | Actual=25 Expected=25
+[PASS] Final Result | Actual=45 Expected=45
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=10 Expected=10
+[PASS] Slice 2 Y | Actual=25 Expected=25
+[PASS] Final Result | Actual=45 Expected=45
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=10 Expected=10
+[PASS] Slice 2 Y | Actual=25 Expected=25
+[PASS] Final Result | Actual=45 Expected=45
+[PASS] Mode 1 Slice 1 Y | Actual=10 Expected=10
+[PASS] Mode 1 Slice 2 Y | Actual=25 Expected=25
+[PASS] Mode 1 Final Result | Actual=45 Expected=45
+
+================================
+MODE 2: PREVIOUS OUTPUT FEEDBACK
+================================
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=45 Expected=45
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=45 Expected=45
+[PASS] Slice 2 Y | Actual=45 Expected=45
+[PASS] Final Result | Actual=20 Expected=20
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=45 Expected=45
+[PASS] Slice 2 Y | Actual=60 Expected=60
+[PASS] Final Result | Actual=65 Expected=65
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=55 Expected=55
+[PASS] Slice 2 Y | Actual=60 Expected=60
+[PASS] Final Result | Actual=80 Expected=80
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=55 Expected=55
+[PASS] Slice 2 Y | Actual=70 Expected=70
+[PASS] Final Result | Actual=80 Expected=80
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=55 Expected=55
+[PASS] Slice 2 Y | Actual=70 Expected=70
+[PASS] Final Result | Actual=90 Expected=90
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=55 Expected=55
+[PASS] Slice 2 Y | Actual=70 Expected=70
+[PASS] Final Result | Actual=90 Expected=90
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=55 Expected=55
+[PASS] Slice 2 Y | Actual=70 Expected=70
+[PASS] Final Result | Actual=90 Expected=90
+[PASS] Mode 2 Slice 1 Y | Actual=55 Expected=55
+[PASS] Mode 2 Slice 2 Y | Actual=70 Expected=70
+[PASS] Mode 2 Final Result | Actual=90 Expected=90
+
+================================
+MODE 3: INTERLEAVED INPUT STREAMS
+================================
+Stream A: 5, 6, 7
+Stream B: 2, 3, 4
+Interleaved sequence: 5, 2, 6, 3, 7, 4
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=5 Expected=5
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=20 Expected=20
+[PASS] Slice 3 X | Actual=2 Expected=2
+[PASS] Slice 2 X | Actual=5 Expected=5
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=20 Expected=20
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=15 Expected=15
+[PASS] Slice 3 product | Actual=8 Expected=8
+[PASS] Slice 3 X | Actual=6 Expected=6
+[PASS] Slice 2 X | Actual=2 Expected=2
+[PASS] Slice 1 X | Actual=5 Expected=5
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=15 Expected=15
+[PASS] Final Result | Actual=8 Expected=8
+[PASS] Slice 1 product | Actual=10 Expected=10
+[PASS] Slice 2 product | Actual=6 Expected=6
+[PASS] Slice 3 product | Actual=24 Expected=24
+[PASS] Slice 3 X | Actual=3 Expected=3
+[PASS] Slice 2 X | Actual=6 Expected=6
+[PASS] Slice 1 X | Actual=2 Expected=2
+[PASS] Slice 1 Y | Actual=10 Expected=10
+[PASS] Slice 2 Y | Actual=6 Expected=6
+[PASS] Final Result | Actual=39 Expected=39
+[PASS] Slice 1 product | Actual=4 Expected=4
+[PASS] Slice 2 product | Actual=18 Expected=18
+[PASS] Slice 3 product | Actual=12 Expected=12
+[PASS] Slice 3 X | Actual=7 Expected=7
+[PASS] Slice 2 X | Actual=3 Expected=3
+[PASS] Slice 1 X | Actual=6 Expected=6
+[PASS] Slice 1 Y | Actual=4 Expected=4
+[PASS] Slice 2 Y | Actual=28 Expected=28
+[PASS] Final Result | Actual=18 Expected=18
+[PASS] Slice 1 product | Actual=12 Expected=12
+[PASS] Slice 2 product | Actual=9 Expected=9
+[PASS] Slice 3 product | Actual=28 Expected=28
+[PASS] Slice 3 X | Actual=4 Expected=4
+[PASS] Slice 2 X | Actual=7 Expected=7
+[PASS] Slice 1 X | Actual=3 Expected=3
+[PASS] Slice 1 Y | Actual=12 Expected=12
+[PASS] Slice 2 Y | Actual=13 Expected=13
+[PASS] Final Result | Actual=56 Expected=56
+[PASS] Slice 1 product | Actual=6 Expected=6
+[PASS] Slice 2 product | Actual=21 Expected=21
+[PASS] Slice 3 product | Actual=16 Expected=16
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=4 Expected=4
+[PASS] Slice 1 X | Actual=7 Expected=7
+[PASS] Slice 1 Y | Actual=6 Expected=6
+[PASS] Slice 2 Y | Actual=33 Expected=33
+[PASS] Final Result | Actual=29 Expected=29
+[PASS] Slice 1 product | Actual=14 Expected=14
+[PASS] Slice 2 product | Actual=12 Expected=12
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=4 Expected=4
+[PASS] Slice 1 Y | Actual=14 Expected=14
+[PASS] Slice 2 Y | Actual=18 Expected=18
+[PASS] Final Result | Actual=33 Expected=33
+[PASS] Slice 1 product | Actual=8 Expected=8
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=8 Expected=8
+[PASS] Slice 2 Y | Actual=14 Expected=14
+[PASS] Final Result | Actual=18 Expected=18
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=8 Expected=8
+[PASS] Final Result | Actual=14 Expected=14
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=8 Expected=8
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Slice 1 product | Actual=0 Expected=0
+[PASS] Slice 2 product | Actual=0 Expected=0
+[PASS] Slice 3 product | Actual=0 Expected=0
+[PASS] Slice 3 X | Actual=0 Expected=0
+[PASS] Slice 2 X | Actual=0 Expected=0
+[PASS] Slice 1 X | Actual=0 Expected=0
+[PASS] Slice 1 Y | Actual=0 Expected=0
+[PASS] Slice 2 Y | Actual=0 Expected=0
+[PASS] Final Result | Actual=0 Expected=0
+[PASS] Mode 3 Slice 1 X drained | Actual=0 Expected=0
+[PASS] Mode 3 Slice 2 X drained | Actual=0 Expected=0
+[PASS] Mode 3 Slice 3 X drained | Actual=0 Expected=0
+[PASS] Mode 3 Slice 1 Y drained | Actual=0 Expected=0
+[PASS] Mode 3 Slice 2 Y drained | Actual=0 Expected=0
+[PASS] Mode 3 Final Result drained | Actual=0 Expected=0
+
+================================
+ALL THREE MODES TEST SUMMARY
+Passed: 414
+Failed: 0
+================================
+ALL THREE MODE CHECKS PASSED
+testbench/systolic_array_latch_tb.sv:291: $finish called at 520000 (1ps)

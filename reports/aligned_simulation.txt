@@ -1,0 +1,31 @@
+VCD info: dumpfile simulation/aligned_waveform.vcd opened for output.
+PASS: Reset verification
+----------------------------------------
+SELF-CHECKING ALIGNED ARRAY TESTBENCH
+----------------------------------------
+
+TEST 1: SINGLE IMPULSE
+PASS: Cycle 7 | Expected=45 | Actual=45
+PASS: Reset verification
+
+TEST 2: INTERLEAVED STREAMS
+PASS: Cycle 7 | Expected=45 | Actual=45
+PASS: Cycle 8 | Expected=36 | Actual=36
+PASS: Cycle 9 | Expected=18 | Actual=18
+PASS: Cycle 10 | Expected=-9 | Actual=-9
+PASS: Cycle 11 | Expected=-27 | Actual=-27
+PASS: Cycle 12 | Expected=54 | Actual=54
+PASS: Reset verification
+
+TEST 3: SIGNED ARITHMETIC
+PASS: Cycle 7 | Expected=-45 | Actual=-45
+PASS: Cycle 8 | Expected=-76 | Actual=-76
+PASS: Cycle 9 | Expected=76 | Actual=76
+PASS: Cycle 10 | Expected=119 | Actual=119
+PASS: Cycle 11 | Expected=-128 | Actual=-128
+
+----------------------------------------
+TOTAL OUTPUT CHECKS PASSED: 12
+ALL RTL VERIFICATION TESTS PASSED
+----------------------------------------
+testbench/systolic_array_aligned_tb.sv:193: $finish called at 396000 (1ps)
