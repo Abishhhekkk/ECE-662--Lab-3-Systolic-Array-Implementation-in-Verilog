@@ -1,7 +1,7 @@
 
 `timescale 1ns/1ps
 
-module systolic_slice_latch #(
+module systolic_slice #(
     parameter DATA_WIDTH = 8
 )(
     input logic clk,

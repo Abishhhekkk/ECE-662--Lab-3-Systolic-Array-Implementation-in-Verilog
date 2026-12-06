@@ -1,6 +1,6 @@
 `timescale 1ns/1ps
 
-module systolic_array_latch #(
+module systolic_array_top #(
     parameter DATA_WIDTH = 8
 )(
     input logic clk,
@@ -26,7 +26,7 @@ module systolic_array_latch #(
     logic signed [DATA_WIDTH-1:0] y_s2;
 
     // Slice 3
-    systolic_slice_latch #(
+    systolic_slice #(
         .DATA_WIDTH(DATA_WIDTH)
     ) slice3 (
         .clk(clk),
@@ -39,7 +39,7 @@ module systolic_array_latch #(
     );
 
     // Slice 2
-    systolic_slice_latch #(
+    systolic_slice #(
         .DATA_WIDTH(DATA_WIDTH)
     ) slice2 (
         .clk(clk),
@@ -52,7 +52,7 @@ module systolic_array_latch #(
     );
 
     // Slice 1
-    systolic_slice_latch #(
+    systolic_slice #(
         .DATA_WIDTH(DATA_WIDTH)
     ) slice1 (
         .clk(clk),

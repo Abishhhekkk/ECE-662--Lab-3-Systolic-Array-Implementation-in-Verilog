@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Part (d): cycle-accurate model of the latch W1 array; checks reports/latch_trace.csv.
-Usage: python3 systolic_model.py [reports/latch_trace.csv]   (weights/width read from the CSV header)"""
+Usage: python3 latch_model.py [reports/latch_trace.csv]   (weights/width read from the CSV header)"""
 import sys, re
 
 def wrap(v, dw):
@@ -35,6 +35,11 @@ def main(path):
         if arr.y_out != y:
             errs += 1; print(f"mode{mode} T={c}: rtl={y} model={arr.y_out}")
         arr.step(x, yp)
-    print("MODEL MATCHES RTL" if errs == 0 else f"{errs} mismatches")
+    if errs == 0:
+        print("MODEL MATCHES RTL")
+        return 0
+    print(f"{errs} mismatches")
+    return 1
 
-if __name__ == "__main__": main(sys.argv[1] if len(sys.argv) > 1 else "reports/latch_trace.csv")
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else "reports/latch_trace.csv"))

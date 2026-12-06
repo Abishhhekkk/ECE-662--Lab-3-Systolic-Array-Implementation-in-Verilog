@@ -28,7 +28,7 @@ def reference(inputs, yprev=None):
             result += W1 * inputs[c-6]
 
         if c >= 4:
-            result += yprev[c-4]
+            result += yprev[c-3]
 
         outputs.append(wrap_signed(result))
 

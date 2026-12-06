@@ -18,7 +18,7 @@ module systolic_slice_latch_tb;
     integer passed = 0;
 
     // Device Under Test
-    systolic_slice_latch #(
+    systolic_slice #(
         .DATA_WIDTH(DATA_WIDTH)
     ) DUT (
         .clk(clk),

@@ -11,7 +11,7 @@ module latch_w1_window_tb;
     integer cycle = 0;
     integer i;
 
-    systolic_array_latch dut (
+    systolic_array_top dut (
         .clk(clk),
         .rst_n(rst_n),
         .x_in(x_in),

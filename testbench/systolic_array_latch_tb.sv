@@ -25,7 +25,7 @@ module systolic_array_latch_tb;
     integer mode3_cycle = 0;
 
     // DUT
-    systolic_array_latch #(
+    systolic_array_top #(
         .DATA_WIDTH(DATA_WIDTH)
     ) dut (
         .clk(clk),

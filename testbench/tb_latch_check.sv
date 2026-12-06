@@ -10,7 +10,7 @@ module tb_latch_check;
     logic signed [DW-1:0] x_in, y_prev, y_res, x_ign;
     logic signed [DW-1:0] w1 = 3, w2 = -2, w3 = 5;
 
-    systolic_array_latch #(DW) dut (.clk, .rst_n, .x_in, .y_prev, .w1, .w2, .w3, .result(y_res));
+    systolic_array_top #(DW) dut (.clk, .rst_n, .x_in, .y_prev, .w1, .w2, .w3, .result(y_res));
     always #5 clk = ~clk;
 
     int xs[NA], yp[NA], yo[NA], yo_m1[NA];
@@ -79,7 +79,11 @@ module tb_latch_check;
             end
         end
         $fclose(f);
-        if (errors == 0) $display("PASS: all modes"); else $display("FAIL: %0d errors", errors);
-        $finish;
+        if (errors == 0) begin
+            $display("PASS: all modes");
+            $finish;
+        end else begin
+            $fatal(1, "FAIL: %0d errors", errors);
+        end
     end
 endmodule
