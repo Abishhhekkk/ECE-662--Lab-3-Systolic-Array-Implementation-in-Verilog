@@ -22,41 +22,48 @@
  Yosys 0.33 (git sha1 2584903a060)
 
 
--- Running command `read_verilog -sv rtl/systolic_slice_latch.v rtl/systolic_array_latch.v; hierarchy -top systolic_array_latch; proc; opt; stat' --
+-- Running command `
+read_verilog -sv rtl/systolic_slice.v rtl/systolic_array_top.v
+hierarchy -check -top systolic_array_top
+proc
+opt
+check
+stat
+' --
 
-1. Executing Verilog-2005 frontend: rtl/systolic_slice_latch.v
-Parsing SystemVerilog input from `rtl/systolic_slice_latch.v' to AST representation.
-Generating RTLIL representation for module `\systolic_slice_latch'.
+1. Executing Verilog-2005 frontend: rtl/systolic_slice.v
+Parsing SystemVerilog input from `rtl/systolic_slice.v' to AST representation.
+Generating RTLIL representation for module `\systolic_slice'.
 Successfully finished Verilog frontend.
 
-2. Executing Verilog-2005 frontend: rtl/systolic_array_latch.v
-Parsing SystemVerilog input from `rtl/systolic_array_latch.v' to AST representation.
-Generating RTLIL representation for module `\systolic_array_latch'.
+2. Executing Verilog-2005 frontend: rtl/systolic_array_top.v
+Parsing SystemVerilog input from `rtl/systolic_array_top.v' to AST representation.
+Generating RTLIL representation for module `\systolic_array_top'.
 Successfully finished Verilog frontend.
 
 3. Executing HIERARCHY pass (managing design hierarchy).
 
 3.1. Analyzing design hierarchy..
-Top module:  \systolic_array_latch
-Used module:     \systolic_slice_latch
+Top module:  \systolic_array_top
+Used module:     \systolic_slice
 Parameter \DATA_WIDTH = 8
 
-3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\systolic_slice_latch'.
+3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\systolic_slice'.
 Parameter \DATA_WIDTH = 8
-Generating RTLIL representation for module `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Generating RTLIL representation for module `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000'.
 Parameter \DATA_WIDTH = 8
-Found cached RTLIL representation for module `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Found cached RTLIL representation for module `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000'.
 Parameter \DATA_WIDTH = 8
-Found cached RTLIL representation for module `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Found cached RTLIL representation for module `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000'.
 
 3.3. Analyzing design hierarchy..
-Top module:  \systolic_array_latch
-Used module:     $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000
+Top module:  \systolic_array_top
+Used module:     $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000
 
 3.4. Analyzing design hierarchy..
-Top module:  \systolic_array_latch
-Used module:     $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000
-Removing unused module `\systolic_slice_latch'.
+Top module:  \systolic_array_top
+Used module:     $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000
+Removing unused module `\systolic_slice'.
 Removed 1 unused modules.
 
 4. Executing PROC pass (convert processes to netlists).
@@ -65,9 +72,9 @@ Removed 1 unused modules.
 Cleaned up 0 empty switches.
 
 4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
-Marked 1 switch rules as full_case in process $proc$rtl/systolic_slice_latch.v:56$17 in module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.
-Marked 2 switch rules as full_case in process $proc$rtl/systolic_slice_latch.v:0$14 in module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.
-Marked 1 switch rules as full_case in process $proc$rtl/systolic_slice_latch.v:39$12 in module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.
+Marked 1 switch rules as full_case in process $proc$rtl/systolic_slice.v:56$17 in module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.
+Marked 2 switch rules as full_case in process $proc$rtl/systolic_slice.v:0$14 in module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.
+Marked 1 switch rules as full_case in process $proc$rtl/systolic_slice.v:39$12 in module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.
 Removed a total of 0 dead cases.
 
 4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
@@ -77,62 +84,62 @@ Promoted 1 assignment to connection.
 4.4. Executing PROC_INIT pass (extract init attributes).
 
 4.5. Executing PROC_ARST pass (detect async resets in processes).
-Found async reset \rst_n in `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:56$17'.
-Found async reset \rst_n in `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:39$12'.
+Found async reset \rst_n in `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:56$17'.
+Found async reset \rst_n in `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:39$12'.
 
 4.6. Executing PROC_ROM pass (convert switches to ROMs).
 Converted 0 switches.
 <suppressed ~2 debug messages>
 
 4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
-Creating decoders for process `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:56$17'.
+Creating decoders for process `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:56$17'.
      1/1: $0\y_out[7:0]
-Creating decoders for process `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:0$14'.
+Creating decoders for process `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:0$14'.
      1/2: $2\product_latch[7:0]
      2/2: $1\product_latch[7:0]
-Creating decoders for process `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:39$12'.
+Creating decoders for process `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:39$12'.
      1/1: $0\x_reg[7:0]
 
 4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
-Latch inferred for signal `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.\product_latch' from process `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:0$14': $auto$proc_dlatch.cc:427:proc_dlatch$54
+Latch inferred for signal `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.\product_latch' from process `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:0$14': $auto$proc_dlatch.cc:427:proc_dlatch$54
 
 4.9. Executing PROC_DFF pass (convert process syncs to FFs).
-Creating register for signal `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.\y_out' using process `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:56$17'.
+Creating register for signal `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.\y_out' using process `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:56$17'.
   created $adff cell `$procdff$55' with positive edge clock and negative level reset.
-Creating register for signal `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.\x_reg' using process `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:39$12'.
+Creating register for signal `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.\x_reg' using process `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:39$12'.
   created $adff cell `$procdff$56' with positive edge clock and negative level reset.
 
 4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
 
 4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
-Removing empty process `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:56$17'.
-Found and cleaned up 2 empty switches in `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:0$14'.
-Removing empty process `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:0$14'.
-Removing empty process `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice_latch.v:39$12'.
+Removing empty process `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:56$17'.
+Found and cleaned up 2 empty switches in `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:0$14'.
+Removing empty process `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:0$14'.
+Removing empty process `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/systolic_slice.v:39$12'.
 Cleaned up 2 empty switches.
 
 4.12. Executing OPT_EXPR pass (perform const folding).
-Optimizing module systolic_array_latch.
-Optimizing module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.
+Optimizing module systolic_array_top.
+Optimizing module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.
 <suppressed ~15 debug messages>
 
 5. Executing OPT pass (performing simple optimizations).
 
 5.1. Executing OPT_EXPR pass (perform const folding).
-Optimizing module systolic_array_latch.
-Optimizing module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.
+Optimizing module systolic_array_top.
+Optimizing module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.
 
 5.2. Executing OPT_MERGE pass (detect identical cells).
-Finding identical cells in module `\systolic_array_latch'.
-Finding identical cells in module `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Finding identical cells in module `\systolic_array_top'.
+Finding identical cells in module `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000'.
 <suppressed ~6 debug messages>
 Removed a total of 2 cells.
 
 5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
-Running muxtree optimizer on module \systolic_array_latch..
+Running muxtree optimizer on module \systolic_array_top..
   Creating internal representation of mux trees.
   No muxes found in this module.
-Running muxtree optimizer on module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000..
+Running muxtree optimizer on module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
@@ -140,65 +147,70 @@ Removed 0 multiplexer ports.
 <suppressed ~1 debug messages>
 
 5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
-  Optimizing cells in module \systolic_array_latch.
-  Optimizing cells in module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.
+  Optimizing cells in module \systolic_array_top.
+  Optimizing cells in module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.
 Performed a total of 0 changes.
 
 5.5. Executing OPT_MERGE pass (detect identical cells).
-Finding identical cells in module `\systolic_array_latch'.
-Finding identical cells in module `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Finding identical cells in module `\systolic_array_top'.
+Finding identical cells in module `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000'.
 Removed a total of 0 cells.
 
 5.6. Executing OPT_DFF pass (perform DFF optimizations).
 
 5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
-Finding unused cells or wires in module \systolic_array_latch..
-Finding unused cells or wires in module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module \systolic_array_top..
+Finding unused cells or wires in module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000..
 Removed 3 unused cells and 27 unused wires.
 <suppressed ~4 debug messages>
 
 5.8. Executing OPT_EXPR pass (perform const folding).
-Optimizing module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.
-Optimizing module systolic_array_latch.
+Optimizing module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.
+Optimizing module systolic_array_top.
 
 5.9. Rerunning OPT passes. (Maybe there is more to do..)
 
 5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
-Running muxtree optimizer on module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000..
+Running muxtree optimizer on module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
-Running muxtree optimizer on module \systolic_array_latch..
+Running muxtree optimizer on module \systolic_array_top..
   Creating internal representation of mux trees.
   No muxes found in this module.
 Removed 0 multiplexer ports.
 <suppressed ~1 debug messages>
 
 5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
-  Optimizing cells in module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.
-  Optimizing cells in module \systolic_array_latch.
+  Optimizing cells in module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.
+  Optimizing cells in module \systolic_array_top.
 Performed a total of 0 changes.
 
 5.12. Executing OPT_MERGE pass (detect identical cells).
-Finding identical cells in module `$paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000'.
-Finding identical cells in module `\systolic_array_latch'.
+Finding identical cells in module `$paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Finding identical cells in module `\systolic_array_top'.
 Removed a total of 0 cells.
 
 5.13. Executing OPT_DFF pass (perform DFF optimizations).
 
 5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
-Finding unused cells or wires in module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000..
-Finding unused cells or wires in module \systolic_array_latch..
+Finding unused cells or wires in module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module \systolic_array_top..
 
 5.15. Executing OPT_EXPR pass (perform const folding).
-Optimizing module $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000.
-Optimizing module systolic_array_latch.
+Optimizing module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000.
+Optimizing module systolic_array_top.
 
 5.16. Finished OPT passes. (There is nothing left to do.)
 
-6. Printing statistics.
+6. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000...
+Checking module systolic_array_top...
+Found and reported 0 problems.
 
-=== $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000 ===
+7. Printing statistics.
+
+=== $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000 ===
 
    Number of wires:                 14
    Number of wire bits:             84
@@ -215,7 +227,7 @@ Optimizing module systolic_array_latch.
      $mul                            1
      $mux                            1
 
-=== systolic_array_latch ===
+=== systolic_array_top ===
 
    Number of wires:                 13
    Number of wire bits:             90
@@ -225,12 +237,12 @@ Optimizing module systolic_array_latch.
    Number of memory bits:            0
    Number of processes:              0
    Number of cells:                  3
-     $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000      3
+     $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000      3
 
 === design hierarchy ===
 
-   systolic_array_latch              1
-     $paramod\systolic_slice_latch\DATA_WIDTH=s32'00000000000000000000000000001000      3
+   systolic_array_top                1
+     $paramod\systolic_slice\DATA_WIDTH=s32'00000000000000000000000000001000      3
 
    Number of wires:                 55
    Number of wire bits:            342
@@ -247,6 +259,6 @@ Optimizing module systolic_array_latch.
      $mul                            3
      $mux                            3
 
-End of script. Logfile hash: a2cc259ce8, CPU: user 0.02s system 0.00s, MEM: 10.00 MB peak
+End of script. Logfile hash: 3aed608036, CPU: user 0.02s system 0.02s, MEM: 10.00 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 29% 4x opt_expr (0 sec), 14% 3x opt_merge (0 sec), ...
+Time spent: 25% 4x opt_expr (0 sec), 16% 3x opt_merge (0 sec), ...
