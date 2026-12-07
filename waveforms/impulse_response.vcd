@@ -1,0 +1,349 @@
+$date
+	Sun Dec  6 21:34:19 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module latch_w1_window_tb $end
+$var wire 8 ! result [7:0] $end
+$var reg 1 " clk $end
+$var reg 1 # rst_n $end
+$var reg 8 $ w1 [7:0] $end
+$var reg 8 % w2 [7:0] $end
+$var reg 8 & w3 [7:0] $end
+$var reg 8 ' x_in [7:0] $end
+$var reg 8 ( y_prev [7:0] $end
+$var integer 32 ) csv [31:0] $end
+$var integer 32 * cycle [31:0] $end
+$var integer 32 + i [31:0] $end
+$scope module dut $end
+$var wire 1 " clk $end
+$var wire 1 # rst_n $end
+$var wire 8 , w1 [7:0] $end
+$var wire 8 - w2 [7:0] $end
+$var wire 8 . w3 [7:0] $end
+$var wire 8 / x_in [7:0] $end
+$var wire 8 0 y_prev [7:0] $end
+$var wire 8 1 y_s2 [7:0] $end
+$var wire 8 2 y_s1 [7:0] $end
+$var wire 8 3 x_unused [7:0] $end
+$var wire 8 4 x_s3 [7:0] $end
+$var wire 8 5 x_s2 [7:0] $end
+$var wire 8 6 result [7:0] $end
+$var parameter 32 7 DATA_WIDTH $end
+$scope module slice1 $end
+$var wire 1 " clk $end
+$var wire 1 # rst_n $end
+$var wire 8 8 w_in [7:0] $end
+$var wire 8 9 x_out [7:0] $end
+$var wire 8 : y_in [7:0] $end
+$var wire 8 ; x_in [7:0] $end
+$var wire 8 < product_comb [7:0] $end
+$var wire 8 = accumulation_result [7:0] $end
+$var parameter 32 > DATA_WIDTH $end
+$var reg 8 ? product_latch [7:0] $end
+$var reg 8 @ x_reg [7:0] $end
+$var reg 8 A y_out [7:0] $end
+$upscope $end
+$scope module slice2 $end
+$var wire 1 " clk $end
+$var wire 1 # rst_n $end
+$var wire 8 B w_in [7:0] $end
+$var wire 8 C x_out [7:0] $end
+$var wire 8 D y_in [7:0] $end
+$var wire 8 E x_in [7:0] $end
+$var wire 8 F product_comb [7:0] $end
+$var wire 8 G accumulation_result [7:0] $end
+$var parameter 32 H DATA_WIDTH $end
+$var reg 8 I product_latch [7:0] $end
+$var reg 8 J x_reg [7:0] $end
+$var reg 8 K y_out [7:0] $end
+$upscope $end
+$scope module slice3 $end
+$var wire 1 " clk $end
+$var wire 1 # rst_n $end
+$var wire 8 L w_in [7:0] $end
+$var wire 8 M x_in [7:0] $end
+$var wire 8 N x_out [7:0] $end
+$var wire 8 O y_in [7:0] $end
+$var wire 8 P product_comb [7:0] $end
+$var wire 8 Q accumulation_result [7:0] $end
+$var parameter 32 R DATA_WIDTH $end
+$var reg 8 S product_latch [7:0] $end
+$var reg 8 T x_reg [7:0] $end
+$var reg 8 U y_out [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1000 R
+b1000 H
+b1000 >
+b1000 7
+$end
+#0
+$dumpvars
+bx U
+bx T
+b0 S
+bx Q
+bx P
+bx O
+bx N
+b0 M
+b100 L
+bx K
+bx J
+b0 I
+bx G
+bx F
+bx E
+bx D
+bx C
+b11 B
+bx A
+bx @
+b0 ?
+b0 =
+bx <
+bx ;
+b0 :
+bx 9
+b10 8
+bx 6
+bx 5
+bx 4
+bx 3
+bx 2
+bx 1
+b0 0
+b0 /
+b100 .
+b11 -
+b10 ,
+bx +
+b0 *
+b10000000000000000000000000000011 )
+b0 (
+b0 '
+b100 &
+b11 %
+b10 $
+0#
+0"
+bx !
+$end
+#5000
+b0 P
+b0 4
+b0 E
+b0 N
+b0 T
+b0 !
+b0 6
+b0 U
+b0 F
+b0 5
+b0 ;
+b0 C
+b0 J
+b0 Q
+b0 1
+b0 K
+b0 O
+b0 <
+b0 3
+b0 9
+b0 @
+b0 G
+b0 2
+b0 A
+b0 D
+1"
+#10000
+0"
+#15000
+1"
+#20000
+b0 +
+1#
+0"
+#25000
+1"
+#30000
+b101 '
+b101 /
+b101 M
+0"
+#35000
+b10100 P
+b101 4
+b101 E
+b101 N
+b101 T
+1"
+#36000
+b1 +
+b1 *
+#40000
+b10100 Q
+b10100 S
+b0 '
+b0 /
+b0 M
+0"
+#45000
+b0 P
+b0 4
+b0 E
+b0 N
+b0 T
+b10100 !
+b10100 6
+b10100 U
+b1111 F
+b101 5
+b101 ;
+b101 C
+b101 J
+1"
+#46000
+b10 +
+b10 *
+#50000
+b1111 G
+b1111 I
+b0 Q
+b0 S
+0"
+#55000
+b1010 <
+b101 3
+b101 9
+b101 @
+b1111 Q
+b1111 1
+b1111 K
+b1111 O
+b0 F
+b0 5
+b0 ;
+b0 C
+b0 J
+b0 !
+b0 6
+b0 U
+1"
+#56000
+b11 +
+b11 *
+#60000
+b1010 =
+b1010 ?
+b0 G
+b0 I
+0"
+#65000
+b1111 !
+b1111 6
+b1111 U
+b0 Q
+b0 1
+b0 K
+b0 O
+b0 <
+b0 3
+b0 9
+b0 @
+b1010 G
+b1010 2
+b1010 A
+b1010 D
+1"
+#66000
+b100 +
+b100 *
+#70000
+b0 =
+b0 ?
+0"
+#75000
+b0 G
+b0 2
+b0 A
+b0 D
+b1010 Q
+b1010 1
+b1010 K
+b1010 O
+b0 !
+b0 6
+b0 U
+1"
+#76000
+b101 +
+b101 *
+#80000
+0"
+#85000
+b1010 !
+b1010 6
+b1010 U
+b0 Q
+b0 1
+b0 K
+b0 O
+1"
+#86000
+b110 +
+b110 *
+#90000
+0"
+#95000
+b0 !
+b0 6
+b0 U
+1"
+#96000
+b111 +
+b111 *
+#100000
+0"
+#105000
+1"
+#106000
+b1000 +
+b1000 *
+#110000
+0"
+#115000
+1"
+#116000
+b1001 +
+b1001 *
+#120000
+0"
+#125000
+1"
+#126000
+b1010 +
+b1010 *
+#130000
+0"
+#135000
+1"
+#136000
+b1011 +
+b1011 *
+#140000
+0"
+#145000
+1"
+#146000
+b1100 +
+b1100 *

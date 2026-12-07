@@ -1,0 +1,9 @@
+W1 SYSTOLIC ARRAY VERIFICATION
+--------------------------------
+Trace file : reports/impulse_trace.csv
+Weights    : (2, 3, 4)
+Data width : 8
+Samples    : 12
+
+Sampling convention: POST-EDGE
+MODEL MATCHES RTL

@@ -1,0 +1,9 @@
+W1 SYSTOLIC ARRAY VERIFICATION
+--------------------------------
+Trace file : reports/latch_trace.csv
+Weights    : (3, -2, 5)
+Data width : 8
+Samples    : 144
+
+Sampling convention: PRE-EDGE
+MODEL MATCHES RTL
